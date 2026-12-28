@@ -14,16 +14,12 @@ does GEN move.
 | Item | Value |
 | --- | --- |
 | Network | StudioNet (chain ID 61999) |
-| Contract address | _pending deployment — see `deployments/studionet.json`_ |
-| Explorer | https://explorer-studio.genlayer.com |
-| Deploy tx | _pending_ |
-| Live frontend | _pending Vercel deployment_ |
+| Contract address | `0x19fFcb920396dFB676657B78DEB22b17A7034f67` |
+| Explorer | https://explorer-studio.genlayer.com/address/0x19fFcb920396dFB676657B78DEB22b17A7034f67 |
+| Deploy tx | `0xd8bfe11a247143e879bb9bfd434c4192aad1160e44187007318cbdf5bf9259de` (ACCEPTED) |
+| Live frontend | https://carevisit-bond.vercel.app |
 | GitHub | https://github.com/tuanh2/carevisit-bond |
 
-> Deployment signs with the project owner's `main-deployer` account, so the
-> address is filled in at deploy time and synced across
-> `deployments/studionet.json`, the frontend env files, this table, and
-> Vercel. Nothing in this repo contains a private key.
 
 ## Why this needs GenLayer
 

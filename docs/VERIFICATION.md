@@ -10,7 +10,13 @@
 - Frontend: `npm test` 4 passed, `npm run build` exit 0.
   `npm audit --omit=dev` could not run: registry policy denied the audit
   endpoint in this environment. Re-run before public deploy.
-## Live (pending owner account)
+## Live (deployed 2026-12-28)
+- Contract: `0x19fFcb920396dFB676657B78DEB22b17A7034f67`, deploy tx
+  `0xd8bfe11a247143e879bb9bfd434c4192aad1160e44187007318cbdf5bf9259de` (ACCEPTED).
+- `get_owner` readback: `0x6a6916cfe543a8eca9fc62981c407d4eb997d775` (main-deployer).
+- GitHub: https://github.com/tuanh2/carevisit-bond · Vercel: https://carevisit-bond.vercel.app (HTTP 200).
+- Still pending: two-wallet live flow (create plan -> submit note -> verdict -> withdraw).
+## Live checklist
 1. Deploy to StudioNet with `main-deployer` (scripts/deploy_guide.py),
    record address + tx in deployments/studionet.json, confirm ACCEPTED.
 2. `genlayer call <addr> get_owner` / `get_total_plans` readback.

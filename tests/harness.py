@@ -2,6 +2,9 @@ import hashlib
 import json
 from pathlib import Path
 
+import pytest
+
+pytest.importorskip("gltest", reason="direct-mode suite needs genlayer-test; mock suite covers portable gate")
 from gltest.direct import VMContext, create_address, deploy_contract
 
 CONTRACT = Path(__file__).resolve().parents[1] / "contracts" / "care_visit_bond.py"

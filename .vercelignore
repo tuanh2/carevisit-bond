@@ -1,10 +1,6 @@
+contracts/
+tests/
+docs/
+*.py
 requirements.txt
 pyproject.toml
-conftest.py
-tests/
-contracts/
-deployments/
-assets/
-docs/
-scripts/
-samples/

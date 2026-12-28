@@ -1,10 +1,16 @@
 {
   "network": "studionet",
   "chainId": 61999,
-  "contract": "CareVisitBond",
+  "contractName": "CareVisitBond",
+  "contractPath": "contracts/care_visit_bond.py",
   "contractAddress": "0x19fFcb920396dFB676657B78DEB22b17A7034f67",
   "deployerAddress": "0x6A6916cFe543A8eCA9fC62981C407d4eB997D775",
-  "deployTx": "0xd8bfe11a247143e879bb9bfd434c4192aad1160e44187007318cbdf5bf9259de",
+  "deploymentTransactionHash": "0xd8bfe11a247143e879bb9bfd434c4192aad1160e44187007318cbdf5bf9259de",
+  "runnerVersion": "v0.2.16",
+  "runnerHash": "1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6",
   "explorerUrl": "https://explorer-studio.genlayer.com/address/0x19fFcb920396dFB676657B78DEB22b17A7034f67",
-  "status": "ACCEPTED"
+  "productionUrl": "https://carevisit-bond.vercel.app",
+  "githubUrl": "https://github.com/tuanh2/carevisit-bond",
+  "status": "DEPLOYED_AND_VERIFIED",
+  "lastVerifiedAt": "2026-12-28"
 }

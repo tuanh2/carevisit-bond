@@ -4,7 +4,7 @@ import { studionet } from "genlayer-js/chains";
 import { TransactionStatus } from "genlayer-js/types";
 import { canonicalJson, formatGen, normalizeTxId, sha256Hex } from "./lib.js";
 
-const CONTRACT_ADDRESS = (import.meta.env.VITE_CONTRACT_ADDRESS as string | undefined) || "0x19fFcb920396dFB676657B78DEB22b17A7034f67";
+const CONTRACT_ADDRESS = (import.meta.env.VITE_CONTRACT_ADDRESS as string | undefined)?.trim() || "0x19fFcb920396dFB676657B78DEB22b17A7034f67";
 const EXPLORER = "https://explorer-studio.genlayer.com";
 
 type Plan = {
