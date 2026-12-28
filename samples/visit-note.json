@@ -1,0 +1,9 @@
+{
+  "visit_date": "2026-12-28",
+  "arrived": "08:02",
+  "departed": "09:10",
+  "tasks_done": ["meds-reminder", "breakfast", "mobility"],
+  "observations": "Medication box empty after reminder, ate full breakfast, walked 10 minutes inside with support, no warning signs observed.",
+  "escalation_reported": false,
+  "escalation_detail": ""
+}

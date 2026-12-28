@@ -1,0 +1,10 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "contract": "CareVisitBond",
+  "contractAddress": "0x19fFcb920396dFB676657B78DEB22b17A7034f67",
+  "deployerAddress": "0x6A6916cFe543A8eCA9fC62981C407d4eB997D775",
+  "deployTx": "0xd8bfe11a247143e879bb9bfd434c4192aad1160e44187007318cbdf5bf9259de",
+  "explorerUrl": "https://explorer-studio.genlayer.com/address/0x19fFcb920396dFB676657B78DEB22b17A7034f67",
+  "status": "ACCEPTED"
+}

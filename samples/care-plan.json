@@ -1,0 +1,14 @@
+{
+  "recipient_alias": "Recipient A (synthetic)",
+  "tasks": [
+    {"id": "meds-reminder", "label": "Remind about the pre-sorted morning medication box", "required": true},
+    {"id": "breakfast", "label": "Prepare breakfast and confirm it was eaten", "required": true},
+    {"id": "mobility", "label": "Supervised short walk inside the home", "required": true},
+    {"id": "tidy", "label": "Light tidy of the living area", "required": false}
+  ],
+  "escalation_triggers": [
+    "Recipient fell or cannot get up",
+    "Recipient refuses all food and drink",
+    "New confusion or slurred speech observed"
+  ]
+}
